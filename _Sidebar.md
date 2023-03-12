@@ -1,4 +1,4 @@
-<h1>💒 Home</h1>
+<h1>🏡 Home</h1>
 <h1>🌂 Product Backlog</h1>
 <ul>
 <li><a href="https://github.com/orgs/Bob-Lion/projects/1">백로그</a></li>
