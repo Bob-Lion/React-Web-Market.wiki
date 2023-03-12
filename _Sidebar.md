@@ -17,7 +17,7 @@
   <details>
     <summary>🥤 주간 스크럼</summary>
     <ul>
-      <li><a href="https://github.com/Bob-Lion/React-Web-Market/wiki/23.03.11~23.03.12-%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%81%AC%EB%9F%BC"></a></li>
+      <li><a href="https://github.com/Bob-Lion/React-Web-Market/wiki/23.03.11~23.03.12-%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%81%AC%EB%9F%BC">23년 03월 12~13일</a></li>
       <li><a href="http://"></a></li>
       <li><a href="http://"></a></li>
     </ul>
