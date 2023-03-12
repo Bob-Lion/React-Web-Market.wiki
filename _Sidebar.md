@@ -1,7 +1,7 @@
 <h1>🏡 Home</h1>
 <h1>🌂 Product Backlog</h1>
 
-<p>&nbsp;&nbsp;<a href="https://github.com/orgs/Bob-Lion/projects/1">백로그</a></p>
+<p><a href="https://github.com/orgs/Bob-Lion/projects/1">Product Backlog</a></p>
 
 <h1>☔ Progress</h1>
   <details>
