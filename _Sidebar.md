@@ -1,4 +1,6 @@
 <h1>🏡 Home</h1>
+Welcome to the React-Web-Market wiki!
+
 <h1>🌂 Product Backlog</h1>
 
 <p><a href="https://github.com/orgs/Bob-Lion/projects/1">Product Backlog</a></p>
