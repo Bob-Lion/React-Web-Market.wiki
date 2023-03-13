@@ -1,5 +1,5 @@
 <h1>🏡 Home</h1>
-Welcome to the React-Web-Market wiki!
+Welcome to the <b>React-Web-Market</b> wiki!
 
 <h1>🌂 Product Backlog</h1>
 
