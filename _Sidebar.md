@@ -34,7 +34,7 @@ Welcome to the <b>React-Web-Market</b> wiki!
 </details>
 
 
-<h1>  📚 Gound Rule </h1>
+<h1>  📚 Ground Rule </h1>
   <ul>
     <li><a href="https://">Git commit convention</a></li>
     <li><a href="https://">code convention</a></li>
